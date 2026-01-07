@@ -1,0 +1,8 @@
+.vscode
+__pycache__
+Pipfile.lock
+.env
+env
+.venv
+venv
+get-pip(1)
